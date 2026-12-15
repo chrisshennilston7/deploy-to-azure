@@ -1,0 +1,1 @@
+document.getElementById("app").innerHTML="\n  <h1>Azure Deployment Successful</h1>\n  <p>GitHub Actions + Webpack + Docker + Azure</p>\n  <p>GH-200 Staging Environment</p>\n";
