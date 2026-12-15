@@ -101,3 +101,5 @@ jobs:
             az cache purge
             az account clear
 
+
+# Trigger staging deployment lab
